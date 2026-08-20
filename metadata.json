@@ -1,0 +1,6 @@
+{
+  "name": "VisualizeLogic",
+  "description": "Paste any LeetCode problem link or title to automatically generate interactive step-by-step animated algorithm visualizations and explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
