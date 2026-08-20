@@ -17,6 +17,7 @@ import { audioNarrator } from './utils/audioNarration';
 import { fetchAlgorithmVisualization } from './services/aiVisualizer';
 import { useTheme } from './context/ThemeContext';
 import { AlertCircle, Sparkles } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const { isDark } = useTheme();
@@ -313,6 +314,9 @@ export default function App() {
         isOpen={isCodeModalOpen}
         onClose={() => setIsCodeModalOpen(false)}
       />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
